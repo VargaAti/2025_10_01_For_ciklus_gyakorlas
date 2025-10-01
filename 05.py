@@ -8,4 +8,4 @@
 """
 szam = int(input("Adj meg egy számot: "))
 for i in range(1, 11):
-    print(f"5 * {i} = {szam * i}")
+    print(f"{szam} * {i} = {szam * i}")
